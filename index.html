@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroViva | Sustentabilidade na Agricultura</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i> <span>AgroViva</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#pilares">Pilares</a></li>
+                <li><a href="#tecnologias">Tecnologias</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#contato" class="btn-nav">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1>O Futuro da Agricultura é Sustentável</h1>
+            <p>Cultivando a terra com respeito ao meio ambiente, inovação tecnológica e responsabilidade social para nutrir as próximas gerações.</p>
+            <a href="#pilares" class="btn-main">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="section">
+        <h2>Nossos Pilares</h2>
+        <p class="section-subtitle">Como equilibramos produção e preservação ambiental.</p>
+        
+        <div class="cards-container">
+            <div class="card">
+                <i class="fa-solid fa-droplet card-icon"></i>
+                <h3>Gestão Hídrica</h3>
+                <p>Uso eficiente da água através de irrigação gota a gota e captação de água da chuva, reduzindo o desperdício.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-seedling card-icon"></i>
+                <h3>Solo Vivo</h3>
+                <p>Práticas de rotação de culturas e adubação orgânica que mantêm os nutrientes do solo sem esgotá-lo.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-shield-halved card-icon"></i>
+                <h3>Defesa Natural</h3>
+                <p>Prioridade para o manejo integrado de pragas (MIP), diminuindo drasticamente o uso de defensivos químicos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologias" class="section bg-light">
+        <h2>Tecnologia no Campo</h2>
+        <p class="section-subtitle">A inovação aliada à preservação da natureza.</p>
+        
+        <div class="tech-content">
+            <div class="tech-box">
+                <h3><i class="fa-solid fa-satellite-dish"></i> Agricultura de Precisão</h3>
+                <p>Uso de sensores e drones para mapear a saúde da lavoura, aplicando insumos apenas onde é realmente necessário.</p>
+            </div>
+            <div class="tech-box">
+                <h3><i class="fa-solid fa-solar-panel"></i> Energia Limpa</h3>
+                <p>Fazendas movidas a energia solar e biomassa, reduzindo a pegada de carbono de toda a cadeia produtiva.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <div class="about-container">
+            <h2>Quem Somos</h2>
+            <p>Somos um movimento de agricultores, cientistas e tecnólogos unidos pelo propósito de transformar a produção de alimentos. Acreditamos que a alta produtividade não precisa custar a saúde do nosso planeta.</p>
+        </div>
+    </section>
+
+    <section id="contato" class="section bg-dark">
+        <h2>Fale Conosco</h2>
+        <p class="section-subtitle">Quer saber como aplicar essas soluções na sua região? Mande uma mensagem.</p>
+        
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso!');">
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit" class="btn-submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroViva. Todos os direitos reservados. Cultivando um amanhã melhor.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
